@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shamim's CPF retirement plan</title>
+<meta name="claude:search" content="A one-page infographic projecting a CPF member's savings up to age 55 and the monthly income he can draw from 65. It shows a growth bar chart, the split at 55 under the Enhanced Retirement Sum, two ways to draw down the Ordinary Account, and the assumptions behind the figures. Clean white page with green and pink blocks, like a simple retirement planning poster.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0f0d,#eef5f1);--mute:light-dark(#4a5550,#a9bdb3);--g:#00a86b;--gk:light-dark(#00804f,#3fd49b);--p:light-dark(#ffd6e0,#4a2430);--pk:light-dark(#9c2343,#ffb3c5);--line:light-dark(#dfe6e2,#1f3a2e);--soft:light-dark(#f2faf6,#0a2419)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.05;font-weight:800}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:10px}
+p{margin:0 0 10px;max-width:68ch}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.lead{color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--g);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px)}
+.hero .sub{font-size:19px;margin-top:14px;opacity:.95}
+.big{font-size:clamp(56px,9vw,96px);font-weight:800;line-height:1;margin:18px 0 4px}
+.hero small{font-size:16px;opacity:.9}
+.card{background:#fff;color:#0b0f0d;border-radius:14px;padding:clamp(16px,2.5vw,26px)}
+.card h3{font-size:20px;margin-bottom:14px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #e3e8e5;flex-wrap:wrap}
+.row:last-child{border:0}
+.row b{font-size:22px}
+.row.t{background:#ffd6e0;margin:8px -12px 0;padding:12px;border-radius:10px;border:0}
+.row.t b{font-size:28px}
+.note{font-size:14px;color:#4a5550;margin:10px 0 0}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:22px;position:relative}
+.step{padding:0 14px 0 0;position:relative}
+.dot{width:22px;height:22px;border-radius:50%;background:var(--g);border:4px solid var(--bg);box-shadow:0 0 0 3px var(--g);position:relative;z-index:1}
+.steps::before{content:"";position:absolute;top:9px;left:10px;right:10px;height:4px;background:var(--g)}
+.step .age{font-size:28px;font-weight:800;margin:12px 0 2px}
+.step .when{color:var(--mute);font-size:15px}
+.step p{font-size:16px;margin-top:8px}
+@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}.steps::before{top:10px;bottom:10px;left:9px;right:auto;width:4px;height:auto}.step{padding:0 0 22px 40px}.dot{position:absolute;left:0;top:4px}.step .age{margin-top:0}}
+</style><style>
+.bars{margin-top:18px;display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:12px;align-items:center}
+.bar .lab{font-size:15px;color:var(--mute);line-height:1.2}
+.bar .lab b{color:var(--ink);display:block;font-size:16px}
+.track{position:relative;height:34px}
+.fill{height:100%;background:var(--g);border-radius:0 6px 6px 0;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;color:#fff;font-weight:600;font-size:15px;white-space:nowrap}
+.fill.last{background:var(--pk);color:var(--bg)}
+.soft{background:var(--soft)}
+</style><style>
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);margin-top:18px}
+.box{border-radius:14px;padding:clamp(18px,2.5vw,28px)}
+.box.ra{background:var(--g);color:#fff}
+.box.oa{background:var(--p);color:var(--ink)}
+.box .amt{font-size:clamp(34px,5vw,48px);font-weight:800;line-height:1;margin:8px 0 10px}
+.box p{font-size:16px;margin:0}
+.box .to{margin-top:14px;padding-top:12px;border-top:1px solid currentColor;font-size:16px}
+.box .to b{font-size:22px}
+.whole{height:22px;display:flex;border-radius:6px;overflow:hidden;margin-top:18px}
+.whole span{display:block}
+@media(max-width:640px){.split{grid-template-columns:minmax(0,1fr)}}
+</style><style>
+.cmp{display:grid;gap:14px;margin-top:18px}
+.c{display:grid;grid-template-columns:9em minmax(0,1fr);gap:14px;align-items:center}
+.c .nm{font-weight:600;line-height:1.25}
+.c .nm span{display:block;font-weight:400;color:var(--mute);font-size:15px}
+.st{display:flex;height:40px;border-radius:6px;overflow:hidden;font-size:14px;font-weight:600}
+.st div{display:flex;align-items:center;padding:0 8px;white-space:nowrap;overflow:hidden}
+.s1{background:var(--g);color:#fff}.s2{background:var(--pk);color:var(--bg)}
+.keys{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:15px;color:var(--mute)}
+.keys i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+@media(max-width:560px){.c{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style><style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+ul{margin:8px 0 0;padding-left:20px}
+li{margin-bottom:8px;max-width:68ch}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero"><div class="in">
+  <div>
+    <h1>Shamim's CPF plan: about $11,050 to $11,350 a month from age 65</h1>
+    <p class="sub">If you keep contributing the maximum $37,740 a year until 65, top up your Retirement Account to the Enhanced Retirement Sum with cash at 55, and draw your Ordinary Account down to zero by 85. If you keep $1 million in your OA instead, it is about $7,850 to $8,150.</p>
+    <div class="big">$11,210</div>
+    <small>Middle estimate per month, age 65 to 85, with the OA used up by 85</small>
+  </div>
+  <div class="card">
+    <h3>Monthly income from 65</h3>
+    <div class="row"><span>CPF LIFE (paid for life)</span><b>$3,850 to $4,150</b></div>
+    <div class="row"><span>OA drawdown, empty by 85</span><b>about $7,210</b></div>
+    <div class="row t"><span>Total, age 65 to 85</span><b>$11,050 to $11,350</b></div>
+    <div class="row"><span>OA drawdown, keeping $1 million at 85</span><b>about $4,000</b></div>
+    <div class="row"><span>Total if you keep $1 million</span><b>$7,850 to $8,150</b></div>
+    <p class="note">In today's money, $11,210 in 2041 is worth about $8,300, and $8,000 about $5,900, if prices rise by 2% a year.</p>
+  </div>
+</div></header>
+
+<section class="band"><div class="in">
+  <h2>Four stages from now to 85</h2>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band soft"><div class="in">
+  <h2>Your OA and SA grow to about $996,000 by 55</h2>
+  <p class="lead">In 2026, your salary contributions added about $21,200 to your OA and $10,400 to your SA. The projection repeats this each year, and interest is added on top. Balances are at the end of each year, except the last bar, which is on your 55th birthday.</p>
+  <div class="bars" id="bars"></div>
+  <p class="lead" style="margin-top:14px;font-size:15px">MediSave is not included. You keep it at the Basic Healthcare Sum with voluntary top-ups, and it is used for medical bills and insurance, not monthly income.</p>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>At 55, your savings are split into two pots</h2>
+  <p class="lead">Your Special Account closes at 55. About $261,900 of it goes into a new Retirement Account (RA), which is the Full Retirement Sum (FRS). The rest, about $150,000, moves to your OA. You then add about $261,900 in cash to bring the RA up to the Enhanced Retirement Sum (ERS).</p>
+  <div class="whole" aria-hidden="true"><span style="width:41.6%;background:var(--g)"></span><span style="width:58.4%;background:var(--pk)"></span></div>
+  <div class="split">
+    <div class="box ra">
+      <h3>Retirement Account</h3>
+      <div class="amt">$523,700</div>
+      <p>The estimated ERS in 2031: $261,900 from your SA plus $261,900 cash top-up. It earns about 4% a year plus extra interest.</p>
+      <div class="to">At 65: <b>about $786,100</b><br>All of it goes into CPF LIFE, which pays you every month for life.</div>
+    </div>
+    <div class="box oa">
+      <h3>Ordinary Account</h3>
+      <div class="amt">$734,000</div>
+      <p>Your OA plus the SA balance left after the FRS. It earns 2.5% a year, and your contributions of $37,740 a year from 55 to 65 go here.</p>
+      <div class="to">At 65: <b>about $1,360,900</b><br>You can draw it down to zero by 85, or keep part of it.</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band soft"><div class="in">
+  <h2>Two ways to use your OA</h2>
+  <p class="lead">Drawing the OA down to zero gives the most income until 85. Keeping $1 million at 85 lowers your monthly income by about $3,200 but leaves that sum for your family. CPF LIFE is the same in both cases. Bars use middle estimates per month.</p>
+  <div class="cmp" id="cmp"></div>
+  <div class="keys"><span><i style="background:var(--g)"></i>CPF LIFE, paid for life</span><span><i style="background:var(--pk)"></i>OA drawdown, stops at 85</span></div>
+</div></section>
+
+<section class="band"><div class="in two">
+  <div>
+    <h2>Good to know</h2>
+    <ul>
+      <li>Your OA at 65 comes to about $1.36 million, just below your target of $1.4 to $1.5 million. Working from 65 to 68 would help close the gap.</li><li>After 55, your salary contributions fall to 34% until 60 and 25% from 60. To reach $37,740 a year, you top up by about $3,000 a year until 60 and about $12,200 a year from 60 to 65. The $37,740 annual limit includes both.</li>
+      <li>The cash top-up of about $261,900 roughly doubles your CPF LIFE payout. With the FRS only, CPF LIFE would be about $2,100 a month.</li>
+      <li>To reach the ERS, you must apply to CPF to top up your RA at 55. Without this, CPF sets aside only the FRS.</li>
+      <li>Working from 65 to 68 at half workload is not included here.</li>
+      <li>If you live beyond 85, CPF LIFE keeps paying. Your investments outside CPF are not included.</li>
+      <li>For a personal estimate, log in to CPF with Singpass and use the Retirement Payout Planner.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>What the figures assume</h2>
+    <ul>
+      <li>Starting balances from your CPF statement on 12 December 2026: OA $428,388 and SA $292,700.</li>
+      <li>Salary contributions to 55 stay at the 2026 level. From 55 to 65, $37,740 a year (salary plus voluntary top-ups), all going to the OA because your RA is already above the ERS.</li>
+      <li>Interest stays at OA 2.5% and SA or RA 4%, plus extra interest of about $600 a year before 55 and $900 a year after 55.</li>
+      <li>The FRS and ERS rise 3.5% a year after 2027, giving about $261,900 and $523,700 in 2031.</li>
+      <li>CPF LIFE uses CPF's own estimate for a male member, with a lower figure from an older estimate as the bottom of the range.</li>
+      <li>No OA money is used for housing or withdrawn before 65. All amounts are in future dollars and are estimates. CPF rules and rates may change.</li>
+    </ul>
+  </div>
+</div></section>
+
+<footer class="band soft" style="padding-block:20px"><div class="in"><p class="lead" style="font-size:14px;margin:0">Prepared December 2026 as a planning estimate. This is not financial advice. CPF payout examples are from cpf.gov.sg.</p></div></footer>
+
+<script>
+{
+const steps=[
+  {age:"50",when:"Now, 2026",t:"OA and SA total about $721,000. Your salary contributions continue."},
+  {age:"55",when:"22 Mar 2031",t:"About $996,000. RA set up at the ERS of $523,700 with a cash top-up. About $734,000 in the OA."},
+  {age:"65",when:"22 Mar 2041",t:"You stop work. CPF LIFE starts, and you begin drawing from an OA of about $1.36 million."},
+  {age:"85",when:"2061",t:"The OA is used up, or $1 million is left if you choose. CPF LIFE continues for life."}
+];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><div class="dot"></div><div class="age">Age ${s.age}</div><div class="when">${s.when}</div><p>${s.t}</p></div>`).join('');
+
+const yrs=[["2026",50,744106],["2027",51,800424],["2028",52,858503],["2029",53,918402],["2030",54,980181],["Mar 2031",55,995841]];
+const max=995841;
+document.getElementById('bars').innerHTML=yrs.map((y,i)=>`<div class="bar"><div class="lab"><b>${y[0]}</b>Age ${y[1]}</div><div class="track"><div class="fill${i==yrs.length-1?' last':''}" style="width:${(y[2]/max*100).toFixed(1)}%">$${Math.round(y[2]/1000).toLocaleString('en-GB')}k</div></div></div>`).join('');
+
+const scale=11800;
+const cmp=[
+  {nm:"Use up OA by 85",sub:"Age 65 to 85",a:4000,b:7210,lab:["$4,000","$7,210"]},
+  {nm:"Keep $1 million",sub:"Age 65 to 85",a:4000,b:4000,lab:["$4,000","$4,000"]},
+  {nm:"After 85",sub:"Both choices",a:4000,b:0,lab:["$4,000",""]}
+];
+document.getElementById('cmp').innerHTML=cmp.map(c=>`<div class="c"><div class="nm">${c.nm}${c.sub?`<span>${c.sub}</span>`:''}</div><div class="st"><div class="s1" style="width:${c.a/scale*100}%">${c.lab[0]}</div>${c.b?`<div class="s2" style="width:${c.b/scale*100}%">${c.lab[1]}</div>`:''}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
