@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shamim's CPF retirement plan</title>
-<meta name="claude:search" content="A one-page infographic projecting a CPF member's savings up to age 55 and the monthly income he can draw from 65. It shows a growth bar chart, the split at 55 under the Enhanced Retirement Sum, two ways to draw down the Ordinary Account, and the assumptions behind the figures. Clean white page with green and pink blocks, like a simple retirement planning poster.">
+<meta name="claude:search" content="A one-page infographic projecting a CPF member's savings up to age 55 and the monthly income he can draw from 65. It shows a growth bar chart, the split at 55 under the Enhanced Retirement Sum, two ways to draw down the Ordinary Account, three legacy plans with a fixed monthly income of $7,000, $8,000 or $10,000 and deferred CPF LIFE, and the assumptions behind the figures. Clean white page with green and pink blocks, like a simple retirement planning poster.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -142,6 +142,52 @@ li{margin-bottom:8px;max-width:68ch}
   <p class="lead">Drawing the OA down to zero gives the most income until 85. Keeping $1 million at 85 lowers your monthly income by about $3,200 but leaves that sum for your family. CPF LIFE is the same in both cases. Bars use middle estimates per month.</p>
   <div class="cmp" id="cmp"></div>
   <div class="keys"><span><i style="background:var(--g)"></i>CPF LIFE, paid for life</span><span><i style="background:var(--pk)"></i>OA drawdown, stops at 85</span></div>
+</div></section>
+
+<style>
+.s3{background:var(--p);color:var(--ink)}
+.inh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);margin-top:18px}
+.inh h3{font-size:20px;margin-bottom:12px}
+.tbl{overflow-x:auto;margin-top:18px}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.plan{background:var(--bg);border-radius:14px;padding:18px}
+.plan .amt{font-size:34px;font-weight:800;line-height:1;margin:4px 0 8px}
+.plan p{font-size:15px;margin:0 0 6px}
+@media(max-width:760px){.inh,.plans{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band soft" id="legacy"><div class="in">
+  <h2>Leaving the most to your family: three steady incomes from 65</h2>
+  <p class="lead">All three plans add your bond plan: $5,000 a month from June 2031 plus $40,000 each April, in Savings Bonds and SGS bonds at about 2.25%. That builds a pot of about $1.06 million by 65. To leave the most, each plan starts CPF LIFE at 70 instead of 65, and spends from the bond pot before touching the OA.</p>
+  <div class="plans">
+    <div class="plan"><h3>Plan A</h3><div class="amt">$7,000</div><p>A month, fixed, from 65.</p><p>Worth about $5,200 in today's money in 2041.</p><p>The bond pot never runs out. It still holds about $636,000 at 95.</p></div>
+    <div class="plan"><h3>Plan B</h3><div class="amt">$8,000</div><p>A month, fixed, from 65.</p><p>Worth about $5,950 in today's money in 2041.</p><p>The bond pot lasts beyond 95, with about $121,000 left.</p></div>
+    <div class="plan"><h3>Plan C</h3><div class="amt">$10,000</div><p>A month, fixed, from 65.</p><p>Worth about $7,400 in today's money in 2041.</p><p>The bond pot runs out at about 81. After that, the OA pays the rest.</p></div>
+  </div>
+  <h3 style="font-size:22px;margin-top:28px">Where the money comes from</h3>
+  <p class="lead">From 65 to 70, the whole amount comes from the bond pot. From 70, CPF LIFE pays about $5,330 a month for life (range $5,120 to $5,540), and the bond pot pays the rest.</p>
+  <div class="cmp"><div class="c"><div class="nm">Plan A, $7,000<span>From age 70</span></div><div class="st"><div class="s1" style="width:53.3%">$5,330</div><div class="s3" style="width:16.7%">$1,670</div></div></div><div class="c"><div class="nm">Plan B, $8,000<span>From age 70</span></div><div class="st"><div class="s1" style="width:53.3%">$5,330</div><div class="s3" style="width:26.7%">$2,670</div></div></div><div class="c"><div class="nm">Plan C, $10,000<span>From age 70</span></div><div class="st"><div class="s1" style="width:53.3%">$5,330</div><div class="s3" style="width:46.7%">$4,670</div></div></div></div>
+  <div class="keys"><span><i style="background:var(--g)"></i>CPF LIFE, paid for life</span><span><i style="background:var(--p)"></i>From the bond pot, then the OA</span></div>
+  <h3 style="font-size:22px;margin-top:28px">What your family would receive</h3>
+  <p class="lead">Your bond pot, your OA and any CPF LIFE premium not yet paid out to you. Property is not included.</p>
+  <div class="inh">
+    <div><h3>If you pass away at 85</h3><div class="cmp"><div class="c"><div class="nm">Plan A<span>$7,000 a month</span></div><div class="st"><div class="s1" style="width:81.4%">$2.93m</div></div></div><div class="c"><div class="nm">Plan B<span>$8,000 a month</span></div><div class="st"><div class="s1" style="width:73.0%">$2.63m</div></div></div><div class="c"><div class="nm">Plan C<span>$10,000 a month</span></div><div class="st"><div class="s1" style="width:56.1%">$2.02m</div></div></div></div></div>
+    <div><h3>If you pass away at 95</h3><div class="cmp"><div class="c"><div class="nm">Plan A<span>$7,000 a month</span></div><div class="st"><div class="s1" style="width:97.6%">$3.51m</div></div></div><div class="c"><div class="nm">Plan B<span>$8,000 a month</span></div><div class="st"><div class="s1" style="width:83.3%">$3.00m</div></div></div><div class="c"><div class="nm">Plan C<span>$10,000 a month</span></div><div class="st"><div class="s1" style="width:54.3%">$1.95m</div></div></div></div></div>
+  </div>
+  <div class="tbl"><table>
+    <thead><tr><th>Age at death</th><th>Plan A, $7,000</th><th>Plan B, $8,000</th><th>Plan C, $10,000</th></tr></thead>
+    <tbody><tr><td>70</td><td>$3.25m</td><td>$3.19m</td><td>$3.06m</td></tr><tr><td>75</td><td>$3.12m</td><td>$2.98m</td><td>$2.71m</td></tr><tr><td>80</td><td>$3.01m</td><td>$2.80m</td><td>$2.37m</td></tr><tr><td>85</td><td>$2.93m</td><td>$2.63m</td><td>$2.02m</td></tr><tr><td>90</td><td>$3.20m</td><td>$2.80m</td><td>$1.99m</td></tr><tr><td>95</td><td>$3.51m</td><td>$3.00m</td><td>$1.95m</td></tr></tbody>
+  </table></div>
+  <p class="lead" style="margin-top:14px">Every plan leaves your family about $2 million or more, at least double your $1 million goal. Each extra $1,000 a month you spend costs your family about $300,000 by 85 and about $500,000 by 95.</p>
+  <ul>
+    <li><b>Start CPF LIFE at 70.</b> If you pass away before then, your whole RA of about $960,000 goes to your family, and your payout is higher for life.</li>
+    <li><b>Use your bonds first.</b> Your OA earns 2.5%, more than SGS bonds at about 2.25%, so spending the bond pot first leaves your family more.</li>
+    <li><b>Unused CPF LIFE premium.</b> If you pass away before receiving back what went into CPF LIFE, your family gets the unused part.</li>
+    <li><b>Fixed amounts lose value.</b> Prices rise each year. Your growing OA can fund a raise later if you need one.</li>
+    <li><b>Nominate.</b> Make a CPF nomination so your OA and RA go to the people you choose, and write a will for the bond pot.</li>
+  </ul>
 </div></section>
 
 <section class="band"><div class="in two">
