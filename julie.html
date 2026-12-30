@@ -44,23 +44,23 @@ p{margin:0 0 10px;max-width:68ch}
 </style>
 <header class="band hero"><div class="in">
   <div>
-    <h1>Julie's CPF plan: about $7,600 to $7,900 a month from age 65</h1>
-    <p class="sub">If she keeps making the same voluntary contributions until 55, sets aside the Enhanced Retirement Sum, and draws her Ordinary Account down to zero by 85.</p>
-    <div class="big">$7,730</div>
+    <h1>Julie's retirement plan: $3,500 a month from 55, $5,000 from 60, and about $8,400 to $9,200 from 65</h1>
+    <p class="sub">If she keeps adding $37,740 a year to CPF and about $4,000 to MediSave until 55, sets aside the Enhanced Retirement Sum, and uses her own savings and insurance payouts first.</p>
+    <div class="big">$8,850</div>
     <small>Middle estimate per month, age 65 to 85</small>
   </div>
   <div class="card">
-    <h3>Monthly income from 65</h3>
-    <div class="row"><span>CPF LIFE (paid for life)</span><b>$4,300 to $4,600</b></div>
-    <div class="row"><span>Ordinary Account drawdown (until 85)</span><b>about $3,280</b></div>
-    <div class="row t"><span>Total, age 65 to 85</span><b>$7,600 to $7,900</b></div>
+    <h3>Monthly income by age</h3>
+    <div class="row"><span>Age 55 to 60, from her savings</span><b>$3,500</b></div>
+    <div class="row"><span>Age 60 to 65, from her savings</span><b>$5,000</b></div>
+    <div class="row t"><span>Age 65 to 85</span><b>$8,400 to $9,200</b></div>
     <div class="row"><span>After 85 (CPF LIFE only)</span><b>$4,300 to $4,600</b></div>
-    <p class="note">In today's money, $7,600 to $7,900 in 2044 is worth about $5,300 to $5,500, if prices rise by 2% a year.</p>
+    <p class="note">From 65, CPF LIFE pays $4,300 to $4,600 a month for life. The rest comes from her savings and her Ordinary Account. In today's money, $8,400 to $9,200 in 2044 is worth about $5,950 to $6,550, if prices rise by 2% a year.</p>
   </div>
 </div></header>
 
 <style>
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:22px;position:relative}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:22px;position:relative}
 .step{padding:0 14px 0 0;position:relative}
 .dot{width:22px;height:22px;border-radius:50%;background:var(--g);border:4px solid var(--bg);box-shadow:0 0 0 3px var(--g);position:relative;z-index:1}
 .steps::before{content:"";position:absolute;top:9px;left:10px;right:10px;height:4px;background:var(--g)}
@@ -70,7 +70,7 @@ p{margin:0 0 10px;max-width:68ch}
 @media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}.steps::before{top:10px;bottom:10px;left:9px;right:auto;width:4px;height:auto}.step{padding:0 0 22px 40px}.dot{position:absolute;left:0;top:4px}.step .age{margin-top:0}}
 </style>
 <section class="band"><div class="in">
-  <h2>Four stages from now to 85</h2>
+  <h2>Five stages from now to 85</h2>
   <div class="steps" id="steps"></div>
 </div></section>
 
@@ -85,10 +85,10 @@ p{margin:0 0 10px;max-width:68ch}
 .soft{background:var(--soft)}
 </style>
 <section class="band soft"><div class="in">
-  <h2>Her OA and SA grow to about $1.06 million by 55</h2>
-  <p class="lead">Each year she adds $37,740 in voluntary contributions ($29,581 to OA and $8,159 to SA), and interest is added on top. Balances are at the end of each year, except the last bar, which is on her 55th birthday.</p>
+  <h2>Her OA and SA grow to about $1.10 million by 55</h2>
+  <p class="lead">Each January she adds $37,740 in voluntary contributions, and interest is added on top. MediSave interest above the Basic Healthcare Sum also flows into her OA each year. Balances are at the end of each year, except the last bar, which is on her 55th birthday.</p>
   <div class="bars" id="bars"></div>
-  <p class="lead" style="margin-top:14px;font-size:15px">MediSave is not included. It is kept for healthcare and cannot go above the Basic Healthcare Sum, so it is not used for monthly income.</p>
+  <p class="lead" style="margin-top:14px;font-size:15px">MediSave is not included. She tops it up by about $4,000 each January to keep it at the Basic Healthcare Sum, and it would hold about $111,000 at 55. It is kept for healthcare, not monthly income.</p>
 </div></section>
 
 <style>
@@ -107,7 +107,7 @@ p{margin:0 0 10px;max-width:68ch}
 <section class="band"><div class="in">
   <h2>At 55, her savings are split into two pots</h2>
   <p class="lead">Her Special Account closes at 55. Her savings go into a new Retirement Account (RA) up to the Enhanced Retirement Sum (ERS), and the rest stays in her Ordinary Account (OA).</p>
-  <div class="whole" aria-hidden="true"><span style="width:54.6%;background:var(--g)"></span><span style="width:45.4%;background:var(--pk)"></span></div>
+  <div class="whole" aria-hidden="true"><span style="width:53%;background:var(--g)"></span><span style="width:47%;background:var(--pk)"></span></div>
   <div class="split">
     <div class="box ra">
       <h3>Retirement Account</h3>
@@ -117,9 +117,9 @@ p{margin:0 0 10px;max-width:68ch}
     </div>
     <div class="box oa">
       <h3>Ordinary Account</h3>
-      <div class="amt">$483,000</div>
+      <div class="amt">$515,800</div>
       <p>What is left after setting aside the ERS. It earns 2.5% a year and she can withdraw it.</p>
-      <div class="to">At 65: <b>about $618,300</b><br>Drawn down evenly over 20 years, it lasts until 85.</div>
+      <div class="to">At 65: <b>about $660,200</b><br>She leaves it untouched until 65, then draws it down by 85.</div>
     </div>
   </div>
 </div></section>
@@ -137,10 +137,22 @@ p{margin:0 0 10px;max-width:68ch}
 @media(max-width:560px){.c{grid-template-columns:minmax(0,1fr);gap:6px}}
 </style>
 <section class="band soft"><div class="in">
+  <h2>Her own savings and insurance payouts</h2>
+  <p class="lead">Besides CPF, she has her own cash and the payouts from five insurance savings plans, all set aside for her. By 55 these come to about $480,000 to $589,000, if they earn 2.25% a year. The payout amounts are estimates, not guaranteed.</p>
+  <div class="card" style="margin-top:18px">
+    <div class="row"><span>Cash today</span><b>$120,000</b></div>
+    <div class="row"><span>2029, PruSave</span><b>about $80,000</b></div>
+    <div class="row"><span>2032, two AIA Smart Growth 21 plans</span><b>$260,000 to $300,000</b></div>
+    <div class="row"><span>2034, Income Harvest (amount on record)</span><b>$45,696</b></div>
+    <div class="row"><span>2039, MyWealthPlan</span><b>$50,862 to $61,729</b></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
   <h2>Why the ERS: more income that lasts for life</h2>
   <p class="lead">Both choices give a similar total from 65 to 85. The difference is after 85. With the ERS, about twice as much keeps coming in for the rest of her life. Bars use middle estimates per month.</p>
   <div class="cmp" id="cmp"></div>
-  <div class="keys"><span><i style="background:var(--g)"></i>CPF LIFE, paid for life</span><span><i style="background:var(--pk)"></i>OA drawdown, stops at 85</span></div>
+  <div class="keys"><span><i style="background:var(--g)"></i>CPF LIFE, paid for life</span><span><i style="background:var(--pk)"></i>Savings and OA, used up by 85</span></div>
 </div></section>
 
 <style>
@@ -149,20 +161,18 @@ ul{margin:8px 0 0;padding-left:20px}
 li{margin-bottom:8px;max-width:68ch}
 @media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band"><div class="in">
-  <h2>Other options: start drawing from the OA at 55</h2>
-  <p class="lead">Julie can take money out of her OA from age 55. If she takes the same amount every month from 55 until 85, she gets about $1,910 a month from 55. From 65, CPF LIFE is added on top. The OA still runs out at 85.</p>
+<section class="band soft"><div class="in">
+  <h2>The plan, stage by stage</h2>
+  <p class="lead">From 55 to 65 she lives on her own savings and insurance payouts, about $510,000 over the ten years. Her OA is left to grow. From 65, CPF LIFE starts, and the rest comes from what is left of her savings and then her OA. Bars use middle estimates per month.</p>
   <div class="cmp">
-    <div class="c"><div class="nm">Start at 55<span>Age 55 to 65</span></div><div class="st"><div class="s2" style="width:23.9%">$1,910</div></div></div>
-    <div class="c"><div class="nm">Start at 55<span>Age 65 to 85</span></div><div class="st"><div class="s1" style="width:55.6%">$4,450</div><div class="s2" style="width:23.9%">$1,910</div></div></div>
-    <div class="c"><div class="nm">Use up by 65<span>Age 55 to 65</span></div><div class="st"><div class="s2" style="width:56.9%">$4,550</div></div></div>
-    <div class="c"><div class="nm">Use up by 65<span>Age 65 onwards</span></div><div class="st"><div class="s1" style="width:55.6%">$4,450</div></div></div>
-    <div class="c"><div class="nm">Start at 65<span>Age 55 to 65</span></div><div class="st" style="background:var(--line)"><div style="color:var(--mute);font-weight:400">Nothing taken out</div></div></div>
-    <div class="c"><div class="nm">Start at 65<span>Age 65 to 85</span></div><div class="st"><div class="s1" style="width:55.6%">$4,450</div><div class="s2" style="width:41%">$3,280</div></div></div>
+    <div class="c"><div class="nm">Age 55 to 60<span>From her savings</span></div><div class="st"><div class="s2" style="width:36.8%">$3,500</div></div></div>
+    <div class="c"><div class="nm">Age 60 to 65<span>From her savings</span></div><div class="st"><div class="s2" style="width:52.6%">$5,000</div></div></div>
+    <div class="c"><div class="nm">Age 65 to 85<span>CPF LIFE plus savings and OA</span></div><div class="st"><div class="s1" style="width:46.8%">$4,450</div><div class="s2" style="width:46.3%">$4,400</div></div></div>
+    <div class="c"><div class="nm">After 85<span>CPF LIFE only</span></div><div class="st"><div class="s1" style="width:46.8%">$4,450</div></div></div>
   </div>
-  <div class="keys"><span><i style="background:var(--g)"></i>CPF LIFE, paid for life</span><span><i style="background:var(--pk)"></i>OA drawdown, stops at 85</span></div>
-  <p class="lead" style="margin-top:14px">Starting at 55 gives her about $229,000 over the ten years before 65. In return, her income from 65 to 85 falls to about $6,200 to $6,500 a month, instead of $7,600 to $7,900. Her OA would hold about $360,000 at 65 instead of $618,000.</p>
-  <p class="lead">She could also use up the whole OA between 55 and 65. That gives about $4,550 a month for ten years, about $546,000 in total. From 65 she lives on CPF LIFE alone, about $4,300 to $4,600 a month for life, so her income stays roughly level from 55 onwards. Bars use middle estimates per month.</p>
+  <div class="keys"><span><i style="background:var(--g)"></i>CPF LIFE, paid for life</span><span><i style="background:var(--pk)"></i>Savings and OA, used up by 85</span></div>
+  <p class="lead" style="margin-top:14px">At 65 she would still have about $78,000 to $234,000 of her own savings, and about $661,600 in her OA.</p>
+  <p class="lead">Other ways to use the same money: if she waited until 65 to start, she would get about $11,300 to $12,100 a month from 65. A level income from 55 to 85 would be about $6,600 to $7,100 a month.</p>
 </div></section>
 
 <section class="band"><div class="in two">
@@ -171,8 +181,11 @@ li{margin-bottom:8px;max-width:68ch}
     <ul>
       <li>To reach the ERS, she must ask CPF to move money from her OA to her RA at 55. Without this, CPF sets aside only the Full Retirement Sum (FRS).</li>
       <li>CPF's payout examples are for a male member. Women usually receive slightly less, so we show a range for CPF LIFE.</li>
-      <li>She can take money out of her OA at any time after 55. Taking out more before 65 lowers the $3,280 a month.</li>
-      <li>If she lives beyond 85, the OA will be empty, but CPF LIFE will keep paying.</li>
+      <li>She can take money out of her OA at any time after 55. Taking out more before 65 lowers her income from 65.</li>
+      <li>The top-ups need about $41,740 in cash each January until 2034.</li>
+      <li>The plan uses up her $120,000 cash, so she should keep an emergency reserve from the insurance payouts or her OA.</li>
+      <li>Who owns each policy, and who is named to receive each payout, still needs checking so that the payouts reach her.</li>
+      <li>If she lives beyond 85, her savings and OA will be empty, but CPF LIFE will keep paying.</li>
       <li>For a personal estimate, log in to CPF with Singpass and use the Retirement Payout Planner.</li>
     </ul>
   </div>
@@ -180,10 +193,12 @@ li{margin-bottom:8px;max-width:68ch}
     <h2>What the figures assume</h2>
     <ul>
       <li>Starting balances from her CPF statement on 12 December 2026: OA $280,624 and SA $273,921.</li>
-      <li>Voluntary contributions of $37,740 every January from 2027 to 2034, with the same OA and SA split as in 2026.</li>
+      <li>Voluntary contributions of $37,740 every January from 2027 to 2034, split between OA and SA by CPF's allocation rates for her age.</li>
+      <li>A MediSave top-up of about $4,000 each January keeps MediSave at the Basic Healthcare Sum, which is assumed to rise by $4,000 a year. MediSave interest above that sum flows into her OA.</li>
+      <li>Her cash and insurance payouts earn 2.25% a year. The lower end of each income range uses the payout amounts on record today, and the upper end uses the higher estimates.</li>
       <li>Interest stays at OA 2.5% and SA or RA 4%, plus extra interest of about $600 a year before 55 and $900 a year after 55.</li>
       <li>The ERS is $456,400 in 2027 and rises 3.5% a year after that, giving about $580,700 in 2034.</li>
-      <li>No OA money is used for housing or withdrawn before 65.</li>
+      <li>No OA money is used for housing or withdrawn before 65, and nothing is added to CPF after 55.</li>
       <li>All amounts are in future dollars and are estimates. CPF rules and rates may change.</li>
     </ul>
   </div>
@@ -194,22 +209,23 @@ li{margin-bottom:8px;max-width:68ch}
 <script>
 {
 const steps=[
-  {age:"47",when:"Now, 2026",t:"OA and SA total about $573,000. She keeps adding $37,740 a year."},
-  {age:"55",when:"30 Mar 2034",t:"About $1.06 million. $580,700 goes into the Retirement Account (ERS). About $483,000 stays in the OA."},
-  {age:"65",when:"30 Mar 2044",t:"CPF LIFE starts. She also begins drawing about $3,280 a month from her OA."},
-  {age:"85",when:"2064",t:"The OA is used up. CPF LIFE of $4,300 to $4,600 a month continues for life."}
+  {age:"47",when:"Now, 2026",t:"OA and SA total about $573,000, and she has $120,000 in cash. She adds $37,740 a year to CPF and about $4,000 to MediSave."},
+  {age:"55",when:"30 Mar 2034",t:"OA and SA reach about $1.10 million. $580,700 goes into the Retirement Account. She starts taking $3,500 a month from her own savings."},
+  {age:"60",when:"30 Mar 2039",t:"She moves up to $5,000 a month, still from her own savings. Her OA is left to grow."},
+  {age:"65",when:"30 Mar 2044",t:"CPF LIFE starts. With her remaining savings and her OA, income rises to about $8,400 to $9,200 a month."},
+  {age:"85",when:"2064",t:"Her savings and OA are used up. CPF LIFE of $4,300 to $4,600 a month continues for life."}
 ];
 document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><div class="dot"></div><div class="age">Age ${s.age}</div><div class="when">${s.when}</div><p>${s.t}</p></div>`).join('');
 
-const yrs=[["2026",47,573118],["2027",48,631038],["2028",49,690715],["2029",50,752203],["2030",51,815561],["2031",52,880848],["2032",53,948128],["2033",54,1017464],["Mar 2034",55,1063658]];
-const max=1063658;
+const yrs=[["2026",47,573023],["2027",48,634168],["2028",49,697310],["2029",50,762514],["2030",51,829894],["2031",52,899522],["2032",53,971472],["2033",54,1045818],["Mar 2034",55,1096452]];
+const max=1096452;
 document.getElementById('bars').innerHTML=yrs.map((y,i)=>`<div class="bar"><div class="lab"><b>${y[0]}</b>Age ${y[1]}</div><div class="track"><div class="fill${i==yrs.length-1?' last':''}" style="width:${(y[2]/max*100).toFixed(1)}%">$${Math.round(y[2]/1000).toLocaleString('en-GB')}k</div></div></div>`).join('');
 
-const scale=8000;
+const scale=9500;
 const cmp=[
-  {nm:"ERS, age 65 to 85",sub:"Chosen plan",a:4450,b:3280,lab:["$4,450","$3,280"]},
+  {nm:"ERS, age 65 to 85",sub:"Chosen plan",a:4450,b:4400,lab:["$4,450","$4,400"]},
   {nm:"ERS, after 85",sub:"",a:4450,b:0,lab:["$4,450",""]},
-  {nm:"FRS, age 65 to 85",sub:"For comparison",a:2250,b:5250,lab:["$2,250","$5,250"]},
+  {nm:"FRS, age 65 to 85",sub:"For comparison",a:2250,b:6370,lab:["$2,250","$6,370"]},
   {nm:"FRS, after 85",sub:"",a:2250,b:0,lab:["$2,250",""]}
 ];
 document.getElementById('cmp').innerHTML=cmp.map(c=>`<div class="c"><div class="nm">${c.nm}${c.sub?`<span>${c.sub}</span>`:''}</div><div class="st"><div class="s1" style="width:${c.a/scale*100}%">${c.lab[0]}</div>${c.b?`<div class="s2" style="width:${c.b/scale*100}%">${c.lab[1]}</div>`:''}</div></div>`).join('');
