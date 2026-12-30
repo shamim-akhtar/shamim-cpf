@@ -24,9 +24,12 @@ a{color:var(--gk);font-weight:600}
 .lead{color:var(--mute)}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:6px}
 .kpi{background:var(--soft);border:2px solid var(--line);border-top:8px solid var(--c);border-radius:14px;padding:18px}
-.kpi b{display:block;font-size:clamp(30px,4vw,38px);line-height:1.1;font-weight:800;color:var(--c)}
+.kpi b{display:block;font-size:clamp(28px,4vw,36px);line-height:1.1;font-weight:800;color:var(--c);overflow-wrap:anywhere}
 .kpi span{color:var(--mute)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
 .card{background:var(--soft);border:2px solid var(--line);border-radius:14px;padding:clamp(16px,2.5vw,24px);margin-top:14px}
+.card.s{border-top:8px solid var(--g)}
+.card.j{border-top:8px solid var(--pk)}
 .card h3{font-size:21px;margin-bottom:8px}
 .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;padding:9px 0;border-bottom:1px solid var(--line)}
 .row:last-child{border:0}
@@ -45,6 +48,7 @@ a{color:var(--gk);font-weight:600}
 .yr b{font-size:22px;color:var(--gk)}
 .yr span{display:block;color:var(--mute)}
 .small{color:var(--mute);font-size:16px;margin-top:10px}
+.warn{border-left:6px solid var(--amber);padding:10px 14px;margin-top:12px;background:color-mix(in srgb,var(--amber) 10%,var(--bg));border-radius:8px}
 .none{color:var(--amber);font-weight:600}
 ul{margin:0;padding-left:1.2em}
 li{margin-bottom:6px}
@@ -56,57 +60,57 @@ li{margin-bottom:6px}
 <header class="band hero"><div class="in">
   <h1>Family financial statement</h1>
   <p>A one-page summary as at 30 December 2026. CPF balances are from the CPF statements dated 12 December 2026. Other figures come from what S has stated and the policy documents on file.</p>
-  <div class="big">About $1.58m</div>
-  <p>in savings and CPF, with no debt. The home and the insurance savings plans are on top of this.</p>
+  <div class="big">About $1.63m</div>
+  <p>in identified assets, with no debt. S and J each have their own pot. The home and four of the five insurance savings plans are not valued here.</p>
 </div></header>
 
 <section class="band"><div class="in">
   <h2>At a glance</h2>
   <div class="kpis">
     <div class="kpi" style="--c:var(--gk)"><b>$0</b><span>Debt. No loans, no car, home fully paid.</span></div>
-    <div class="kpi" style="--c:var(--gk)"><b>About 74%</b><span>of take-home pay saved, after living costs and premiums.</span></div>
-    <div class="kpi" style="--c:var(--blue)"><b>About 4 years</b><span>of living costs covered by liquid savings.</span></div>
-    <div class="kpi" style="--c:var(--pk)"><b>$344,196</b><span>guaranteed from insurance savings plans, 2029 to 2039.</span></div>
+    <div class="kpi" style="--c:var(--g)"><b>$830,088</b><span>S's own assets: CPF and the housing fund.</span></div>
+    <div class="kpi" style="--c:var(--pk)"><b>$795,928</b><span>J's own assets: CPF, cash and one policy's cash value.</span></div>
+    <div class="kpi" style="--c:var(--blue)"><b>$200,000</b><span>Housing fund target by March 2028. $30,000 saved so far.</span></div>
   </div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="in">
-  <h2>What we own and owe</h2>
-  <p class="lead">Only items with a known value today are added up.</p>
-  <div class="card">
-    <h3>Counted</h3>
-    <div class="row"><span>S's CPF</span><b>$800,088</b></div>
-    <div class="row"><span>J's CPF</span><b>$633,545</b></div>
-    <div class="row"><span>Liquid savings</span><b>about $150,000</b></div>
-    <div class="row"><span>Loans and other debts</span><b>$0</b></div>
-    <div class="row t"><span>Net worth counted</span><b>about $1,583,600</b></div>
-    <div class="bar" role="img" aria-label="S's CPF is about 51 per cent, J's CPF about 40 per cent and liquid savings about 9 per cent of the total">
-      <i style="width:50.5%;background:var(--g)"></i><i style="width:40%;background:var(--pk)"></i><i style="width:9.5%;background:var(--blue)"></i>
+  <h2>What each of us owns</h2>
+  <p class="lead">The two pots are kept separate. J's cash and CPF are hers, and S's housing and retirement plans do not draw on them.</p>
+  <div class="two">
+    <div class="card s">
+      <h3>S</h3>
+      <div class="row"><span>CPF Ordinary Account</span><b>$428,388</b></div>
+      <div class="row"><span>CPF Special Account</span><b>$292,700</b></div>
+      <div class="row"><span>CPF MediSave</span><b>$79,000</b></div>
+      <div class="row"><span>Cash, housing fund</span><b>$30,000</b></div>
+      <div class="row t"><span>S's total</span><b>$830,088</b></div>
+      <p class="small">The cash is set aside for the new home, so it is not an emergency fund or retirement money.</p>
     </div>
-    <div class="keys"><span><i style="background:var(--g)"></i>S's CPF, 51%</span><span><i style="background:var(--pk)"></i>J's CPF, 40%</span><span><i style="background:var(--blue)"></i>Liquid savings, 9%</span></div>
+    <div class="card j">
+      <h3>J</h3>
+      <div class="row"><span>CPF Ordinary Account</span><b>$280,624</b></div>
+      <div class="row"><span>CPF Special Account</span><b>$273,921</b></div>
+      <div class="row"><span>CPF MediSave</span><b>$79,000</b></div>
+      <div class="row"><span>Cash, her own</span><b>$120,000</b></div>
+      <div class="row"><span>Income Harvest, cash value today</span><b>$42,382</b></div>
+      <div class="row t"><span>J's total</span><b>$795,928</b></div>
+      <p class="small">Her cash covers about 40 months of household living costs.</p>
+    </div>
   </div>
   <div class="card">
-    <h3>CPF by account, 12 December 2026</h3>
-    <div class="row"><span>S, Ordinary Account</span><b>$428,388</b></div>
-    <div class="row"><span>S, Special Account</span><b>$292,700</b></div>
-    <div class="row"><span>S, MediSave</span><b>$79,000</b></div>
-    <div class="row"><span>J, Ordinary Account</span><b>$280,624</b></div>
-    <div class="row"><span>J, Special Account</span><b>$273,921</b></div>
-    <div class="row"><span>J, MediSave</span><b>$79,000</b></div>
-    <div class="row t"><span>CPF total</span><b>$1,433,634</b></div>
-    <p class="small">Balances are before the interest for 2026 is credited.</p>
-  </div>
-  <div class="card">
-    <h3>Not counted yet</h3>
-    <div class="row"><span>Home, fully paid</span><b class="none">Value not recorded</b></div>
-    <div class="row"><span>Insurance savings plans, value today</span><b class="none">Mostly not recorded</b></div>
-    <p class="small">Only one plan has a cash value on file: Income Harvest at $42,382 today. The five plans together guarantee $344,196 at maturity. See the <a href="insurance.html">insurance page</a>.</p>
+    <div class="row t" style="border-top:0;margin-top:0"><span>Combined identified assets</span><b>$1,626,016</b></div>
+    <div class="bar" role="img" aria-label="S holds about 51 per cent and J about 49 per cent of the identified assets">
+      <i style="width:51.1%;background:var(--g)"></i><i style="width:48.9%;background:var(--pk)"></i>
+    </div>
+    <div class="keys"><span><i style="background:var(--g)"></i>S, 51%</span><span><i style="background:var(--pk)"></i>J, 49%</span></div>
+    <p class="small">CPF balances are before the interest for 2026 is credited. Not included: the home, the value today of the other four insurance savings plans, and any future maturity payouts.</p>
   </div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="in">
   <h2>Money in and out each year</h2>
-  <p class="lead">Based on S's take-home pay only. J's income is not recorded here, so the real surplus is higher.</p>
+  <p class="lead">Based on S's take-home pay. J's tuition income is not recorded.</p>
   <div class="card">
     <div class="row"><span>S's take-home pay, after CPF</span><b>about $150,000</b></div>
     <div class="row"><span>Living costs, about $3,000 a month</span><b>about $36,000</b></div>
@@ -118,41 +122,70 @@ li{margin-bottom:6px}
       <i style="width:24%;background:var(--pk)"></i><i style="width:1.6%;background:var(--amber)"></i><i style="width:30.4%;background:var(--blue)"></i><i style="width:44%;background:var(--g)"></i>
     </div>
     <div class="keys"><span><i style="background:var(--pk)"></i>Living costs, 24%</span><span><i style="background:var(--amber)"></i>PruSave, 2%</span><span><i style="background:var(--blue)"></i>CPF top-ups, 30%</span><span><i style="background:var(--g)"></i>Left over in cash, 44%</span></div>
-    <p class="small">The CPF top-ups are from the 2026 CPF statements and are savings, not spending. This assumes they are paid from S's take-home pay, and that the PruSave premium is not already inside the $3,000 a month. The five PruShield hospital plans cost $2,490 a year in total and are paid from MediSave, not cash. All other policies are fully paid.</p>
+    <p class="small">This assumes the $150,000 already includes bonuses, that the CPF top-ups are paid from it, and that the PruSave premium is not inside the $3,000 a month. Tax is not shown. The five PruShield hospital plans cost $2,490 a year and are paid from MediSave, not cash.</p>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in">
+  <h2>Housing fund for the new flat</h2>
+  <p class="lead">The target is $200,000 by March 2028 for the new five-room flat and its renovation, using S's savings only.</p>
+  <div class="card">
+    <div class="row"><span>December 2026, saved so far</span><b>$30,000</b></div>
+    <div class="row"><span>March 2027</span><b>$78,000</b></div>
+    <div class="row"><span>June 2027</span><b>$96,000</b></div>
+    <div class="row"><span>September 2027</span><b>$114,000</b></div>
+    <div class="row"><span>December 2027</span><b>$152,000</b></div>
+    <div class="row t"><span>March 2028, target</span><b>$200,000</b></div>
+    <p class="small">The plan saves $6,000 a month, plus $10,000 from each of the eight bonus months in March 2027, December 2027 and March 2028.</p>
+    <p class="warn">This plan needs about $122,000 of savings in a full year. The figures above show about $65,900 left over in cash. The gap has not been explained yet, so the plan depends on actual bonus amounts that still need to be confirmed.</p>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in">
+  <h2>Large commitments ahead</h2>
+  <div class="card">
+    <div class="row"><span>New flat and renovation, by March 2028</span><b>$200,000</b></div>
+    <div class="row"><span>PruSave premiums left, 2027 and 2028</span><b>$4,948</b></div>
+    <div class="row"><span>J's voluntary CPF top-ups, each January to 2034</span><b>$37,740 a year</b></div>
+    <div class="row"><span>S's cash top-up to the Enhanced Retirement Sum, March 2031</span><b>about $261,900</b></div>
+    <p class="small">The top-up estimate is from <a href="shamim.html">S's CPF plan</a>. It falls three years after the housing fund is spent, while J's top-ups continue, and it has not been tested against the cash figures above. The children's education costs before 2032 are not budgeted here.</p>
   </div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="in">
   <h2>Money coming back from insurance</h2>
-  <p class="lead">Guaranteed amounts on record, by the year each plan matures. Bonuses still to come are not included.</p>
+  <p class="lead">All five payouts are set aside for J. They are not counted in the assets above, and S's plans do not rely on them. The amounts are estimates, not guaranteed.</p>
   <div class="grid">
-    <div class="yr"><div class="y">2029</div><b>$55,000</b><span>PruSave, for J</span></div>
-    <div class="yr"><div class="y">2032</div><b>$200,000</b><span>Two AIA Smart Growth 21 plans, for A and F. Payout to confirm with AIA.</span></div>
-    <div class="yr"><div class="y">2034</div><b>$45,696</b><span>Income Harvest, for J</span></div>
-    <div class="yr"><div class="y">2039</div><b>$43,500</b><span>MyWealthPlan, for A2. Projected $50,862 to $61,729.</span></div>
+    <div class="yr"><div class="y">2029</div><b>about $80,000</b><span>PruSave, life assured J. Planning estimate.</span></div>
+    <div class="yr"><div class="y">2032</div><b>$260,000 to $300,000</b><span>Two AIA Smart Growth 21 plans, on A and F. S's estimate of $130,000 to $150,000 each.</span></div>
+    <div class="yr"><div class="y">2034</div><b>Not estimated</b><span>Income Harvest, life assured J. Cash value today $42,382.</span></div>
+    <div class="yr"><div class="y">2039</div><b>$50,862 to $61,729</b><span>MyWealthPlan, on A2. From the 2019 illustration. $43,500 is guaranteed.</span></div>
   </div>
+  <p class="small">Total for the four plans with estimates: about $391,000 to $442,000. Who legally owns each policy, and who is named to receive each payout, still needs checking against this intention. See the <a href="insurance.html">insurance page</a>.</p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="in">
   <h2>Income from age 65</h2>
-  <p class="lead">Headline figures from the two CPF plans. The plan pages show how they are worked out.</p>
+  <p class="lead">Each plan stands by itself. The headline figures are from the two CPF plan pages.</p>
   <div class="card">
-    <div class="row"><span>S, from CPF</span><b>about $11,050 to $11,350 a month</b></div>
-    <div class="row"><span>J, from CPF</span><b>about $7,600 to $7,900 a month</b></div>
-    <div class="row"><span>Living costs today</span><b>about $3,000 a month</b></div>
-    <p class="small">See <a href="shamim.html">S's CPF plan</a> and <a href="julie.html">J's CPF plan</a>. These are projections and depend on the assumptions listed on each page.</p>
+    <div class="row"><span>S, from CPF, from March 2041</span><b>about $11,050 to $11,350 a month</b></div>
+    <div class="row"><span>J, from CPF, from March 2044</span><b>about $7,600 to $7,900 a month</b></div>
+    <div class="row"><span>Household living costs today</span><b>about $3,000 a month</b></div>
+    <div class="row"><span>The same living costs in 2041, at 2.5% inflation</span><b>about $4,345 a month</b></div>
+    <p class="small">See <a href="shamim.html">S's CPF plan</a> and <a href="julie.html">J's CPF plan</a>. These are projections and depend on the assumptions listed on each page, including continued top-ups.</p>
   </div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="in">
   <h2>Protection</h2>
   <div class="card">
-    <div class="row"><span>Hospital plan</span><b>All five of us</b></div>
+    <div class="row"><span>Hospital plan, PruShield Plus</span><b>All five of us</b></div>
     <div class="row"><span>Life cover on S, through CPF</span><b>$70,000</b></div>
     <div class="row"><span>Life cover on J, including $70,000 through CPF</span><b>$160,000</b></div>
     <div class="row"><span>Life and critical illness cover on A and F</span><b>$100,000 each</b></div>
     <div class="row"><span>Critical illness cover on S</span><b class="none">None on file</b></div>
     <div class="row"><span>Long-term care supplement for S or J</span><b class="none">None on file</b></div>
+    <div class="row"><span>S's own emergency cash, apart from the housing fund</span><b class="none">None set aside</b></div>
     <p class="small">The CPF cover is the Dependants' Protection Scheme. It falls to $55,000 from age 60 and ends at 65. J's other cover ends in 2029 and 2034 when her plans mature. Details are on the <a href="insurance.html">insurance page</a>.</p>
   </div>
 </div></section>
@@ -161,10 +194,13 @@ li{margin-bottom:6px}
   <h2>To complete this statement</h2>
   <div class="card">
     <ul>
-      <li>An estimated value for the home.</li>
-      <li>Current cash values and projected maturity values for PruSave and the two AIA plans.</li>
-      <li>J's take-home pay, if it should be included.</li>
-      <li>Any investments held outside CPF and savings, such as SRS, Singapore Savings Bonds or shares.</li>
+      <li>Actual net bonus amounts, and whether the $150,000 a year includes bonuses and is after tax.</li>
+      <li>The cost and payment dates for the new flat and its renovation.</li>
+      <li>CPF balances on 1 January 2027, after the 2026 interest is credited.</li>
+      <li>Current statements and maturity projections for all five insurance savings plans.</li>
+      <li>Legal ownership and nominations for each policy, so the payouts reach J as intended.</li>
+      <li>An estimated value for the present home.</li>
+      <li>Wills and Lasting Powers of Attorney for S and J.</li>
     </ul>
   </div>
   <p class="small">This page is a personal summary, not financial advice. Family members are shown by initials.</p>
